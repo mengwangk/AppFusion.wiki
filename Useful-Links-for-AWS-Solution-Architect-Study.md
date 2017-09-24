@@ -7,7 +7,7 @@
 * https://gist.github.com/leonardofed/bbf6459ad154ad5215d354f3825435dc
 * https://www.linkedin.com/pulse/how-get-all-aws-certifications-asia-wong-chun-yin-cyrus-%E9%BB%83%E4%BF%8A%E5%BD%A5-
 * https://acloud.guru/courses?vendors=aws
-
+* http://learnersreference.com/aws-certified-solutions-architect-associate-exam-dumps
 
 
 Next to study
