@@ -11,3 +11,4 @@
 
 Next to study
 * https://aws.amazon.com/certification/certified-big-data-specialty/
+* https://aws.amazon.com/certification/certified-solutions-architect-professional/
