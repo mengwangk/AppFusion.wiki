@@ -8,3 +8,6 @@
 * https://www.linkedin.com/pulse/how-get-all-aws-certifications-asia-wong-chun-yin-cyrus-%E9%BB%83%E4%BF%8A%E5%BD%A5-
 
 
+
+Next to study
+* https://aws.amazon.com/certification/certified-big-data-specialty/
